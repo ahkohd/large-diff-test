@@ -1,11 +1,17 @@
-# Test Project
+# Test Project v2
 
-This is a test project for diffing.
+This is an updated test project for diffing.
 
 ## Features
-- Feature A
+- Feature A (improved)
 - Feature B
-- Feature C
+- Feature D (new!)
+
+## Installation
+pip install test-project
 
 ## Usage
-Run the thing.
+Run the updated thing with new options.
+
+## License
+MIT
